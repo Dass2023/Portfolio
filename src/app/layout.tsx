@@ -17,11 +17,11 @@ export const metadata: Metadata = {
   title: "Arockiadass D | Creative Technologist & XR Director",
   description: "Portfolio of Arockiadass D - Expert in Real-Time Worlds, XR, AI Pipelines & 3D Visualization.",
   keywords: ["XR", "Creative Technologist", "3D Visualization", "Real-time", "Digital Twins", "Unreal Engine", "Web3"],
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://arockiadass.com'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://arockiadass.in'),
   openGraph: {
     title: "Arockiadass D | Creative Technologist",
     description: "Bridging Human Imagination & Digital Reality.",
-    url: "https://arockiadass.com",
+    url: "https://arockiadass.in",
     siteName: "Arockiadass D Portfolio",
     locale: "en_US",
     type: "website",

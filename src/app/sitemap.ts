@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next';
 import { projects } from '@/lib/projects';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://arockiadass.com';
+    const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://arockiadass.in';
 
     // static routes
     const routes = [

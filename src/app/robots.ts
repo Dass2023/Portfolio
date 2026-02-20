@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
             allow: '/',
             disallow: '/private/',
         },
-        sitemap: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://arockiadass.com'}/sitemap.xml`,
+        sitemap: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://arockiadass.in'}/sitemap.xml`,
     };
 }
